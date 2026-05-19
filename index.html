@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashCard APP</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Term & Definition &rarr; Flashcards</h1>
+        <label>Term</label>
+        <input type="text" id="tName" placeholder="Enter term..">
+        <label>Definition</label>
+        <textarea id="defName" placeholder="Enter term definition.."></textarea>
+        <button onclick="saveTerm()">Save Term</button>
+        <button onclick="generateFlashcards()">Generate Flashcards</button>
+        <button onclick="clearAll()">Clear All</button>
+        <p id="message"></p>
+         <p>Tip: Click a flashcard to flip it.</p>
+        <div id="grid"></div>
+    </div>
+</body>
+</html>
